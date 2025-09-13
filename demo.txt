@@ -1,0 +1,2 @@
+File in write mode...Hi how are youfile in write mode 123455678
+ File in append modeIm taaha
